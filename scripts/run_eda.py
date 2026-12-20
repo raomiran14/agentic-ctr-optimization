@@ -5,7 +5,7 @@ Usage: python scripts/run_eda.py data/avazu_sample.csv
 import sys
 
 sys.path.insert(0, "src")
-from ctr_system.data.pipeline import load_csv, quality_checks, time_split  # noqa: E402
+from ctr_system.data.pipeline import load_csv, quality_checks, time_split
 
 
 def main(path: str) -> None:
